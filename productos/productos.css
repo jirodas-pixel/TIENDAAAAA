@@ -1,0 +1,51 @@
+.productos{
+    margin-top: 30px;
+
+}
+
+.productos h3{
+    margin-top: 15px;
+}
+
+.producto{
+    justify-content: center;
+    max-width: 600px;
+    margin: auto;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.producto img{
+    width: 170px;
+    height: auto;
+    display: inline;
+    display: inline-block;
+    border: 1px solid rgb(red);
+    border-radius: 3px;
+    padding: 40px 20px;
+    margin-top: 10px;
+}
+
+.frescos{
+    background-color: brown;
+    color: black;
+    font-weight: 600;
+}
+
+.pan{
+    background-color: darkred;
+    color: black;
+    font-weight: 600;
+}
+
+.pets{
+    background-color: darkred;
+    color: black;
+    font-weight: 600;
+}
+
+.limpieza{
+    background-color: darkred;
+    color: black;
+    font-weight: 600;
+}
